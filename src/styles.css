@@ -1,0 +1,255 @@
+/*=============== GOOGLE FONTS - Insert link for typography ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Anton&display=swap");
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  --header-height: 3.5rem;
+  
+  /*========== Colors ==========*/
+  /*Color mode HSL(hue, saturation, lightness)*/
+  --white-color: hsl(0, 0%, 100%);
+
+  /*========== Font and typography ==========*/
+  /*.5rem = 8px | 1rem = 16px ...*/
+  --body-font: "Anton", sans-serif;
+  --biggest-font-size: 8rem;
+  --normal-font-size: .938rem;
+}
+
+/*========== Responsive typography ==========*/
+@media (width >= 1150px) {
+  :root {
+    --biggest-font-size: 12rem;
+    --normal-font-size: 1rem;
+  }
+}
+
+/*=============== BASE ===============*/
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--body-font);
+  font-size: var(--normal-font-size);
+  color: var(--white-color);
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  outline: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/*=============== REUSABLE CSS CLASSES ===============*/
+.container {
+  max-width: 1120px;
+  margin-inline: 1rem;
+}
+
+.main {
+  overflow: hidden;
+}
+
+/*=============== HEADER & NAV ===============*/
+.header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background: transparent;
+  z-index: 100;
+}
+
+.nav {
+  position: relative;
+  height: var(--header-height);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav_logo {
+  color: var(--white-color);
+}
+
+.nav_toggle {
+  font-size: 1.5rem;
+  color: var(--white-color);
+  cursor: pointer;
+}
+
+/* Navigation for mobile devices */
+@media (width <= 1150px) {
+  .nav_menu {
+    position: fixed;
+    top: -120%;
+    left: 0;
+    width: 100%;
+    background-color: hsla(0, 0%, 0%, 0.2);
+    backdrop-filter: blur(0.75rem);
+    padding-block: 4rem;
+    z-index: 100;
+    transition: top 0.4s;
+  }
+}
+
+.nav_list {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5rem;
+}
+
+.nav_link {
+  color: var(--white-color);
+  transition: color 0.4s;
+}
+
+.nav_close {
+  position: absolute;
+  color: var(--white-color);
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Show menu */
+.show-menu {
+  top: 0;
+}
+
+/*=============== HERO ===============*/
+.hero {
+  position: relative;
+}
+
+.hero_container {
+  height: 100vh;
+}
+
+.hero_bg,
+.hero_title,
+.hero_description,
+.hero_images img {
+  position: absolute;
+}
+
+.hero_bg {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero_images img {
+  max-width: initial;
+  width: 900px;
+  right: -16rem;
+  bottom: 0;
+}
+
+.hero_title {
+  font-size: var(--biggest-font-size);
+  bottom: 12rem;
+  line-height: 120%;
+  font-weight: 400;
+}
+
+.hero_description {
+  bottom: 6rem;
+}
+
+/*=============== BREAKPOINTS ===============*/
+/* For small devices <> */
+@media (width <= 320px) {
+  .hero_title {
+    font-size: 6rem;
+  }
+}
+
+/* For medium devices <> */
+@media (width >= 576px) {
+  .hero_images img {
+    width: 100%;
+    right: 0;
+  }
+  .hero_description {
+    width: 450px;
+  }
+}
+
+@media (width >= 768px) {
+  .hero_title {
+    width: 100%;
+    display: grid;
+  }
+  .hero_title span {
+    justify-self: flex-end;
+    padding-right: 4rem;
+    text-align: right;
+  }
+}
+
+/* For large devices <> */
+@media (width >= 1150px) {
+  .container {
+    margin-inline: auto;
+  }
+  
+  .nav {
+    height: calc(var(--header-height) + 2rem);
+  }
+  .nav_toggle, .nav_close {
+    display: none;
+  }
+  .nav_list {
+    flex-direction: row;
+    align-items: center;
+    column-gap: 4rem;
+  }
+
+  .hero_container {
+    height: 860px;
+  }
+  .hero_title {
+    max-width: 1120px;
+    bottom: initial;
+    top: 11rem;
+  }
+  .hero_title span {
+    padding-right: 3rem;
+  }
+}
+
+@media (width >= 1500px) {
+  .hero_images img {
+    bottom: -4rem;
+  }
+}
+
+/* For taller devices */
+@media (width >= 1150px) and (height >= 860px) {
+  .hero_container {
+    height: 100vh;
+  }
+}

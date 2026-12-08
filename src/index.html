@@ -1,11 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-</head>
-<body>
-  Hello, World!
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="/public/favicon.png" type="image/x-icon" /> 
+    <!--=============== REMIXICONS - Insert link for icons ===============-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" />
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="./styles.css" />
+
+    <title>Desert Landscape Landing Page | Bedimcode</title>
+  </head>
+  <body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="/" class="nav_logo">LANDSCAPE</a>
+
+        <div class="nav_menu" id="nav-menu">
+          <ul class="nav_list">
+            <li>
+              <a href="#" class="nav_link active-link">hero</a>
+            </li>
+            <li>
+              <a href="#" class="nav_link">About Us</a>
+            </li>
+            <li>
+              <a href="#" class="nav_link">Gallery</a>
+            </li>
+            <li>
+              <a href="#" class="nav_link">Tourism</a>
+            </li>
+            <li>
+              <a href="#" class="nav_link">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Close -->
+          <button class="nav_close" id="nav-close" aria-label="Close menu">
+            <i class="ri-close-large-line"></i>
+          </button>
+        </div>
+
+        <!-- Toggle -->
+        <button class="nav_toggle" id="nav-toggle" aria-label="Toggle menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!--==================== HERO ====================-->
+      <section class="hero">
+        <div class="hero_container container">
+
+          <img src="/public/images/img-bg.svg" class="hero_bg">
+  
+          <div class="hero_images">
+            <img src="/public/images/img-1.svg" class="hero_img-1">
+            <img src="/public/images/img-2.svg" class="hero_img-2">
+            <img src="/public/images/img-3.svg" class="hero_img-3">
+            <h1 class="hero_title">
+              <span>LAND<br>SCAPE</span>
+            </h1>
+            <img src="/public/images/img-4.svg" class="hero_img-4">
+            <img src="/public/images/img-5.svg" class="hero_img-5">
+            <img src="/public/images/img-6.svg" class="hero_img-6">
+            <img src="/public/images/img-7.svg" class="hero_img-7">
+            <p class="hero_description">
+              Every landscape tells a story. This is a place where nature
+              reveals its most authentic beauty, inviting you to stop,
+              breathe, and connect with the tranquility that only the
+              natural world can offer.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!--=============== GSAP - Insert link for animations ===============-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="./main.js"></script>
+  </body>
 </html>
